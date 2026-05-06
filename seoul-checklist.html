@@ -1,0 +1,1085 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SEOUL 行前清單 / 2026.05.09 — 05.16</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --bg-2: #f5f3ee;
+    --bg-3: #ebe7dd;
+    --ink: #1a1a1a;
+    --ink-2: #5a5a5a;
+    --ink-3: #9a9a9a;
+    --line: #d8d4ca;
+    --red: #e63232;
+    --blue: #3a7fb8;
+    --olive: #8a9847;
+    --olive-bg: #d8de9a;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "PingFang TC", "Noto Sans TC", -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 400;
+    line-height: 1.7;
+    min-height: 100%;
+  }
+
+  .cover {
+    padding: 56px 24px 36px;
+    text-align: center;
+    border-bottom: 1px solid var(--line);
+    position: relative;
+  }
+  .cover-eyebrow {
+    font-family: ui-monospace, monospace;
+    font-size: 10px;
+    color: var(--blue);
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+  }
+  .cover-ko {
+    font-family: "Times New Roman", serif;
+    font-size: 60px;
+    color: var(--red);
+    letter-spacing: 0.1em;
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+  .cover-en {
+    font-family: "Times New Roman", serif;
+    font-size: 32px;
+    color: var(--red);
+    letter-spacing: 0.15em;
+    line-height: 1;
+    margin: 12px 0 24px;
+    border: 1.5px solid var(--red);
+    display: inline-block;
+    padding: 4px 16px 6px;
+  }
+  .cover-tag {
+    font-family: "Times New Roman", serif;
+    font-size: 14px;
+    color: var(--blue);
+    letter-spacing: 0.06em;
+  }
+  .cover-dates {
+    font-family: "Times New Roman", serif;
+    font-size: 20px;
+    color: var(--blue);
+    letter-spacing: 0.04em;
+    margin-top: 14px;
+    line-height: 1.5;
+  }
+  .cover-zh-vert {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    writing-mode: vertical-rl;
+    font-size: 28px;
+    color: var(--blue);
+    font-family: "Times New Roman", serif;
+    letter-spacing: 0.2em;
+    line-height: 1;
+  }
+
+  .flights {
+    border-bottom: 1px solid var(--line);
+    background: var(--bg-2);
+  }
+  .flight-row {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 14px;
+    padding: 14px 22px;
+    align-items: center;
+  }
+  .flight-row + .flight-row { border-top: 1px solid var(--line); }
+  .flight-tag {
+    font-family: ui-monospace, monospace;
+    font-size: 9px;
+    color: var(--bg);
+    background: var(--blue);
+    padding: 3px 8px;
+    letter-spacing: 0.16em;
+    line-height: 1;
+  }
+  .flight-tag.return { background: var(--red); }
+  .flight-route {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: "Times New Roman", serif;
+  }
+  .flight-airport { text-align: center; line-height: 1.1; }
+  .flight-airport .city { font-size: 11px; color: var(--ink-2); }
+  .flight-airport .code {
+    font-size: 18px;
+    color: var(--red);
+    letter-spacing: 0.05em;
+  }
+  .flight-arrow { color: var(--blue); font-size: 14px; }
+  .flight-time {
+    font-family: ui-monospace, monospace;
+    font-size: 11px;
+    color: var(--ink-2);
+    text-align: right;
+    line-height: 1.5;
+  }
+  .flight-time b { color: var(--ink); font-weight: 600; }
+
+  .home {
+    padding: 18px 22px;
+    background: var(--bg-2);
+    border-bottom: 1px solid var(--line);
+    display: grid;
+    grid-template-columns: 28px 1fr;
+    gap: 14px;
+    align-items: center;
+  }
+  .home-icon {
+    width: 28px;
+    height: 28px;
+    background: var(--ink);
+    color: var(--bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    border-radius: 50%;
+  }
+  .home-text { font-size: 12px; color: var(--ink-2); line-height: 1.5; }
+  .home-text b { color: var(--ink); font-weight: 600; }
+
+  main { max-width: 760px; margin: 0 auto; padding: 0 0 60px; }
+
+  section {
+    padding: 44px 24px 16px;
+    border-bottom: 1px solid var(--line);
+  }
+  .section-head {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 16px;
+    align-items: baseline;
+    margin-bottom: 10px;
+  }
+  .section-num-big {
+    font-family: "Times New Roman", serif;
+    font-size: 56px;
+    color: var(--red);
+    line-height: 0.9;
+  }
+  .section-tag {
+    display: inline-block;
+    background: var(--bg-2);
+    border: 1px solid var(--blue);
+    color: var(--blue);
+    font-family: "Times New Roman", serif;
+    font-size: 14px;
+    padding: 4px 14px 5px;
+    letter-spacing: 0.08em;
+    margin-bottom: 8px;
+  }
+  .section-title {
+    font-size: 16px;
+    color: var(--ink);
+    letter-spacing: 0.04em;
+    font-weight: 500;
+  }
+  .section-en {
+    font-family: ui-monospace, monospace;
+    font-size: 9px;
+    color: var(--ink-3);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-top: 4px;
+  }
+
+  .items { margin-top: 20px; }
+  .item {
+    display: grid;
+    grid-template-columns: 22px 1fr auto;
+    gap: 14px;
+    padding: 14px 0;
+    border-top: 1px solid var(--line);
+    cursor: pointer;
+    align-items: start;
+  }
+  .item:last-child { border-bottom: 1px solid var(--line); }
+
+  .checkbox {
+    width: 20px;
+    height: 20px;
+    border: 1.5px solid var(--ink-2);
+    margin-top: 2px;
+    background: var(--bg);
+    flex-shrink: 0;
+    position: relative;
+  }
+  .item.done .checkbox {
+    background: var(--red);
+    border-color: var(--red);
+  }
+  .checkbox::after {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 2px;
+    width: 7px;
+    height: 11px;
+    border-right: 2px solid var(--bg);
+    border-bottom: 2px solid var(--bg);
+    transform: rotate(45deg);
+    opacity: 0;
+  }
+  .item.done .checkbox::after { opacity: 1; }
+
+  .item-body { min-width: 0; }
+  .item-name {
+    font-size: 15px;
+    color: var(--ink);
+    line-height: 1.5;
+  }
+  .item-name b { color: var(--red); font-weight: 600; }
+  .item.done .item-name {
+    color: var(--ink-3);
+    text-decoration: line-through;
+  }
+  .item-note {
+    margin-top: 6px;
+    font-size: 12.5px;
+    color: var(--ink-2);
+    line-height: 1.65;
+  }
+  .item-note .hash {
+    color: var(--red);
+    font-weight: 600;
+    margin-right: 4px;
+  }
+  .item-note a { color: var(--blue); }
+
+  .priority {
+    flex-shrink: 0;
+    padding: 3px 8px 4px;
+    font-family: ui-monospace, monospace;
+    font-size: 9px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-top: 3px;
+    line-height: 1;
+  }
+  .priority.must { background: var(--red); color: white; }
+  .priority.high { background: var(--olive-bg); color: var(--olive); }
+  .priority.tip {
+    background: transparent;
+    color: var(--ink-3);
+    border: 1px solid var(--line);
+  }
+
+  .warning {
+    margin: 16px 0;
+    padding: 14px 16px;
+    background: #fff5e0;
+    border-left: 3px solid #d97834;
+    font-size: 13px;
+    color: #6b4a1f;
+    line-height: 1.6;
+  }
+  .warning b { color: #d97834; font-weight: 600; }
+
+  .footer {
+    padding: 36px 24px 50px;
+    text-align: center;
+    border-top: 1px solid var(--line);
+    background: var(--bg-2);
+  }
+  .footer-mark {
+    font-family: "Times New Roman", serif;
+    font-size: 32px;
+    color: var(--red);
+    letter-spacing: 0.1em;
+    margin-bottom: 8px;
+  }
+  .footer-text {
+    font-family: "Times New Roman", serif;
+    font-size: 12px;
+    color: var(--blue);
+    letter-spacing: 0.2em;
+  }
+
+  @media (max-width: 480px) {
+    .cover-ko { font-size: 50px; }
+    .cover-en { font-size: 28px; }
+    .cover-zh-vert { font-size: 22px; left: 14px; }
+    .section-num-big { font-size: 44px; }
+    section { padding: 36px 20px 12px; }
+    .flight-row { padding: 12px 18px; gap: 10px; }
+    .flight-airport .code { font-size: 15px; }
+    .flight-time { font-size: 10px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="cover-zh-vert">行前</div>
+  <div class="cover-eyebrow">SEOUL · KOREA / PRE-TRIP CHECKLIST</div>
+  <div class="cover-ko">서울</div>
+  <div class="cover-en">SEOUL</div>
+  <div class="cover-tag">行前 · 出發 · 回程</div>
+  <div class="cover-dates">2026.05.09 — 05.16</div>
+</div>
+
+<div class="flights">
+  <div class="flight-row">
+    <div class="flight-tag">GO</div>
+    <div class="flight-route">
+      <div class="flight-airport"><div class="city">台中</div><div class="code">RMQ</div></div>
+      <div class="flight-arrow">✈</div>
+      <div class="flight-airport"><div class="city">首爾/仁川</div><div class="code">ICN</div></div>
+    </div>
+    <div class="flight-time"><b>10:40</b> 出發<br><b>14:15</b> 抵達</div>
+  </div>
+  <div class="flight-row">
+    <div class="flight-tag return">RTN</div>
+    <div class="flight-route">
+      <div class="flight-airport"><div class="city">首爾/仁川</div><div class="code">ICN</div></div>
+      <div class="flight-arrow">✈</div>
+      <div class="flight-airport"><div class="city">台中</div><div class="code">RMQ</div></div>
+    </div>
+    <div class="flight-time"><b>14:50</b> 出發<br><b>16:30</b> 抵達</div>
+  </div>
+</div>
+
+<div class="home">
+  <div class="home-icon">⌂</div>
+  <div class="home-text">
+    <b>住宿地址</b> · 首爾西大門區長川洞弘益大學站附近<br>
+    10 Sinchon-ro 3na-gil 203, 首爾 03785, 南韓
+  </div>
+</div>
+
+<main>
+
+  <!-- 01 出發前最後幾天 -->
+  <section>
+    <div class="section-head">
+      <div class="section-num-big">01</div>
+      <div>
+        <div class="section-tag">出發前最後 1-2 天</div>
+        <div class="section-title">最後檢查、不能漏的事</div>
+        <div class="section-en">FINAL CHECK / DO NOW</div>
+      </div>
+    </div>
+    <div class="warning">
+      <b>K-ETA：</b>台灣護照 K-ETA 免申請優惠延長至 <b>2026.12.31</b>，這趟不需要辦。但 2026.01.01 起改用 <b>e-Arrival Card 電子入境卡</b>（取代紙本小黃卡），須在<b>入境前 72 小時內</b>線上填寫。
+    </div>
+
+    <div class="items">
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name"><b>填寫 e-Arrival Card 電子入境卡</b></div>
+          <div class="item-note"><span class="hash">#</span>取代紙本小黃卡，必填。最早入境前 72 小時可填（最晚 5/7 中午後）。官網：<a href="https://e-arrivalcard.go.kr" target="_blank">e-arrivalcard.go.kr</a>。需要：護照、航班號 LJ 736、住宿地址、Email。完成後拿到 QR Code 截圖存手機。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name"><b>下載並設定 Naver Map</b></div>
+          <div class="item-note"><span class="hash">#</span>App Store 搜「Naver Map」。首爾用 Naver 比 Google 準很多。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">下載 KakaoTaxi</div>
+          <div class="item-note"><span class="hash">#</span>韓國叫車主要用這個，比 Uber 普及。註冊綁信用卡。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">買 SIM / eSIM</div>
+          <div class="item-note"><span class="hash">#</span>KKday 買 SK / KT 8-9 天吃到飽 eSIM 約 NT$400，抵達自動連線。也可到 ICN 機場 1F 出境大廳 SK / KT 櫃台買。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">信用卡開通海外消費通知</div>
+          <div class="item-note"><span class="hash">#</span>避免在韓國刷卡被風控擋下。打給銀行客服或 App 設定。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name"><b>準備韓元現金</b></div>
+          <div class="item-note"><span class="hash">#</span>出發前在台灣換 ₩100,000-150,000 應急（夜市、傳統市場有時不收卡），剩下到首爾明洞「大使館換錢所」匯率最好。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">準備證件影本</div>
+          <div class="item-note"><span class="hash">#</span>護照、訂房證明、回程機票各一份紙本+手機相簿存檔。分開放兩個地方。</div>
+        </div>
+        <div class="priority high">重要</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">通知家人行程</div>
+          <div class="item-note"><span class="hash">#</span>分享住宿地址、回程班機、緊急聯絡電話給家人。</div>
+        </div>
+        <div class="priority high">重要</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">航空公司 App 線上 Check-in</div>
+          <div class="item-note"><span class="hash">#</span>LJ 真航空出發前 48h 開放線上報到，可選位。</div>
+        </div>
+        <div class="priority high">重要</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 行李清單 -->
+  <section>
+    <div class="section-head">
+      <div class="section-num-big">02</div>
+      <div>
+        <div class="section-tag">行李清單</div>
+        <div class="section-title">8 天 7 夜 + 大量採購</div>
+        <div class="section-en">PACKING LIST</div>
+      </div>
+    </div>
+    <div class="warning">
+      <b>建議：</b>出發帶 24 吋空一半的行李箱 + 一個折疊備用袋。聖水 / 漢南 / 廣藏買回來會爆量，回程鐵定多 5-10 公斤。
+    </div>
+
+    <div class="items">
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name"><b>護照本人</b></div>
+          <div class="item-note"><span class="hash">#</span>效期須距回國日（5/16）至少 6 個月以上。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name"><b>e-Arrival Card QR Code 截圖</b></div>
+          <div class="item-note"><span class="hash">#</span>入境檢查可能會掃。手機相簿存好。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name"><b>信用卡 + 韓元現金</b></div>
+          <div class="item-note"><span class="hash">#</span>主卡+備用卡分開放。現金分兩個地方藏。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name"><b>萬用轉接頭</b></div>
+          <div class="item-note"><span class="hash">#</span>韓國電壓 220V，圓型雙腳插頭。台灣插頭插不進去！</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">手機 + 充電線 + 行動電源</div>
+          <div class="item-note"><span class="hash">#</span>行動電源 ≤20,000mAh 才能上飛機，且必須隨身（不能託運）。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name"><b>備用空袋／折疊行李袋</b></div>
+          <div class="item-note"><span class="hash">#</span>一定要帶。建議帶一個 25-28 吋折疊行李袋備用。回程裝戰利品。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">衣物（5 月中首爾 13-22°C）</div>
+          <div class="item-note"><span class="hash">#</span>短袖 T 4-5 件、長袖／薄毛衣 2-3 件、薄外套 1-2 件、長褲 2-3 件、舒適鞋 2 雙。早晚涼。</div>
+        </div>
+        <div class="priority high">重要</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">防水外套 / 折疊傘</div>
+          <div class="item-note"><span class="hash">#</span>5 月有春雨機率，帶輕便雨衣或折傘。</div>
+        </div>
+        <div class="priority high">重要</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">盥洗用品（旅行裝）</div>
+          <div class="item-note"><span class="hash">#</span>洗髮精、沐浴乳、牙刷牙膏、保養品。住宿可能不齊全。</div>
+        </div>
+        <div class="priority high">重要</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name"><b>個人藥品</b></div>
+          <div class="item-note"><span class="hash">#</span>感冒藥、腸胃藥、頭痛藥、OK 繃。韓國藥局沒處方買藥麻煩。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">隱形眼鏡 / 眼鏡備用</div>
+          <div class="item-note"><span class="hash">#</span>多帶幾副備用，韓國買有度數的隱形眼鏡需要驗光。</div>
+        </div>
+        <div class="priority high">重要</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">夾鏈袋 / 密封袋</div>
+          <div class="item-note"><span class="hash">#</span>裝液體、保存伴手禮、隔開髒衣物。</div>
+        </div>
+        <div class="priority tip">TIP</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">小斜背包 / 後背包</div>
+          <div class="item-note"><span class="hash">#</span>白天逛街用。聖水、廣藏走超多路。</div>
+        </div>
+        <div class="priority tip">TIP</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">環保購物袋</div>
+          <div class="item-note"><span class="hash">#</span>韓國便利商店、超市塑膠袋要錢。</div>
+        </div>
+        <div class="priority tip">TIP</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 出發當天 -->
+  <section>
+    <div class="section-head">
+      <div class="section-num-big">03</div>
+      <div>
+        <div class="section-tag">出發當天 / 5.09 SAT</div>
+        <div class="section-title">清泉崗 → 仁川 → 弘大</div>
+        <div class="section-en">DEPARTURE DAY</div>
+      </div>
+    </div>
+
+    <div class="items">
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name"><b>08:40 抵達清泉崗</b></div>
+          <div class="item-note"><span class="hash">#</span>國際線報到櫃檯起飛前 3 小時開放,至少 09:00 前到櫃台。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">證件最後一次檢查</div>
+          <div class="item-note"><span class="hash">#</span>護照、e-Arrival Card QR、訂房證明、回程機票都要能立刻拿出來。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">行李重量確認</div>
+          <div class="item-note"><span class="hash">#</span>LJ 隨身 7kg 限制，託運看你買的票種。液體 100ml 內、收在透明袋。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">搭 LJ 736 → 14:15 抵 ICN</div>
+          <div class="item-note"><span class="hash">#</span>飛行約 3.5h。記得帶頸枕、降噪耳機。LJ 是廉航不附餐。</div>
+        </div>
+        <div class="priority high">重要</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name"><b>抵達 T2 動線</b></div>
+          <div class="item-note"><span class="hash">#</span>入境（出示護照即可）→ 領行李 → A 出口右轉 → 上 2F 找 Immigration Service 辦 SeS（無人通關，下次入境用）。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">申辦 SeS 自動通關</div>
+          <div class="item-note"><span class="hash">#</span>免費，效期 5 年。下次入境韓國就能走自動通道。T2 二樓綜合辦理中心。</div>
+        </div>
+        <div class="priority high">重要</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">買 T-money 卡</div>
+          <div class="item-note"><span class="hash">#</span>沒在台灣設定 Apple Pay 版的，便利商店或機場服務台都能買實體卡（₩4,000）。</div>
+        </div>
+        <div class="priority high">重要</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">確認 eSIM 已連線</div>
+          <div class="item-note"><span class="hash">#</span>出機場前確認手機有訊號 / Naver Map 能用。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">搭機場線到弘益大學</div>
+          <div class="item-note"><span class="hash">#</span>機場線（紫色 A'REX）11 站，約 1h15m。一般地鐵列車（不是直達車）。</div>
+        </div>
+        <div class="priority high">重要</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">住宿 check-in</div>
+          <div class="item-note"><span class="hash">#</span>先丟行李、洗手間，再出門逛弘大商圈。</div>
+        </div>
+        <div class="priority high">重要</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 在韓國 -->
+  <section>
+    <div class="section-head">
+      <div class="section-num-big">04</div>
+      <div>
+        <div class="section-tag">在韓國 8 天</div>
+        <div class="section-title">日常注意事項</div>
+        <div class="section-en">WHILE IN SEOUL</div>
+      </div>
+    </div>
+
+    <div class="items">
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name"><b>地鐵尖峰時間避開</b></div>
+          <div class="item-note"><span class="hash">#</span>早上 7:30-9:00、晚上 18:00-20:00 是地獄級擁擠。安排行程盡量 10:00 後出發。</div>
+        </div>
+        <div class="priority high">重要</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name"><b>計程車注意</b></div>
+          <div class="item-note"><span class="hash">#</span>KakaoTaxi 叫車最安全。攔黑色高級計程車比銀色貴 30%。零晨 22:00 後跳表多 20%。</div>
+        </div>
+        <div class="priority high">重要</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name"><b>餐廳預約用 Catch Table</b></div>
+          <div class="item-note"><span class="hash">#</span>App 名 캐치테이블。漢南、聖水熱門店都用這個。</div>
+        </div>
+        <div class="priority high">重要</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">小費文化</div>
+          <div class="item-note"><span class="hash">#</span>韓國不用給小費。全部都已含服務費。</div>
+        </div>
+        <div class="priority tip">TIP</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name"><b>退稅注意</b></div>
+          <div class="item-note"><span class="hash">#</span>單筆消費 ₩30,000 以上有退稅。買時告知店員「Tax Free Please」+ 護照。收據要留好！</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">電子錢包</div>
+          <div class="item-note"><span class="hash">#</span>咖啡廳、餐廳基本上都收信用卡。但傳統市場、路邊攤可能只收現金或 Naver Pay / Toss。</div>
+        </div>
+        <div class="priority high">重要</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">地址導航</div>
+          <div class="item-note"><span class="hash">#</span>Naver Map 用韓文搜最準。中文地名搜不到時，用英文或複製韓文。</div>
+        </div>
+        <div class="priority high">重要</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">室內脫鞋</div>
+          <div class="item-note"><span class="hash">#</span>部分餐廳、傳統茶屋、房間需要脫鞋。盡量穿好穿脫的鞋。</div>
+        </div>
+        <div class="priority tip">TIP</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name"><b>避免熱門景點週末擠爆</b></div>
+          <div class="item-note"><span class="hash">#</span>廣藏市場、北村韓屋村週末超擁擠。你的行程剛好週日跑景福宮+北村，盡量 9 點前到。</div>
+        </div>
+        <div class="priority high">重要</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">水可以直接喝</div>
+          <div class="item-note"><span class="hash">#</span>自來水不能生喝，便利商店瓶裝水便宜（₩1,000-1,500）。咖啡廳通常會免費給冰水。</div>
+        </div>
+        <div class="priority tip">TIP</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 回程 -->
+  <section>
+    <div class="section-head">
+      <div class="section-num-big">05</div>
+      <div>
+        <div class="section-tag">回程當天 / 5.16 SAT</div>
+        <div class="section-title">仁川 → 台中 / 退稅 + 託運</div>
+        <div class="section-en">RETURN DAY</div>
+      </div>
+    </div>
+    <div class="warning">
+      <b>關鍵時間：</b>14:50 起飛，<b>11:30 必須抵達 T2</b>，<b>10:00 從弘大上機場線</b>。退稅至少預留 1 小時。
+    </div>
+
+    <div class="items">
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name"><b>前一晚整理行李</b></div>
+          <div class="item-note"><span class="hash">#</span>分類好要託運和手提的東西。退稅大件商品（有海關章的）必須手提！</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name"><b>整理退稅單據</b></div>
+          <div class="item-note"><span class="hash">#</span>按金額排序。&lt;₩75,000 機台退稅、≥₩75,000 海關檢查。把單據和對應商品分開放。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">確認護照、登機證電子檔</div>
+          <div class="item-note"><span class="hash">#</span>線上 Check-in，存 App 或截圖。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name"><b>09:00 收行李檢查護照出門</b></div>
+          <div class="item-note"><span class="hash">#</span>從弘大上機場線 11 站到 ICN T2，約 1h15m。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name"><b>11:30 抵達 ICN T2</b></div>
+          <div class="item-note"><span class="hash">#</span>提早 3 小時到。LJ 是廉航 check-in 慢。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name"><b>退稅流程（依金額分流）</b></div>
+          <div class="item-note"><span class="hash">#</span><b>單筆 &lt; ₩75,000：</b>管制區外 D/E 區或管制區內 249 號門退稅機台直接領現金。<br><span class="hash">#</span><b>單筆 ≥ ₩75,000：</b>需先給海關檢查商品才能退稅。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">託運大件商品退稅</div>
+          <div class="item-note"><span class="hash">#</span>Check-in 時告訴地勤「要給海關檢查」，他們會貼標 → 海關檢查完才能託運。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">手提退稅商品</div>
+          <div class="item-note"><span class="hash">#</span>出境後在管制區內找海關檢查、退稅。</div>
+        </div>
+        <div class="priority high">重要</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">檢查行李重量</div>
+          <div class="item-note"><span class="hash">#</span>LJ 託運通常 20kg。爆重就現場購買加值或丟東西。</div>
+        </div>
+        <div class="priority high">重要</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name"><b>消耗剩餘韓元</b></div>
+          <div class="item-note"><span class="hash">#</span>剩太少（&lt;₩50,000）建議直接在機場買咖啡、零食花掉。剩很多就到機場銀行換成台幣（匯率差）或留下次用。</div>
+        </div>
+        <div class="priority high">重要</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">檢查所有電子設備</div>
+          <div class="item-note"><span class="hash">#</span>行動電源必須隨身，不能託運。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">管制區內午餐</div>
+          <div class="item-note"><span class="hash">#</span>通關後吃午餐。SHAKE SHACK 在管制區外 G 櫃，要吃要先吃再通關。</div>
+        </div>
+        <div class="priority tip">TIP</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name"><b>14:50 LJ 737 起飛</b></div>
+          <div class="item-note"><span class="hash">#</span>飛行約 4 小時，16:30 抵達台中。</div>
+        </div>
+        <div class="priority high">重要</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 緊急聯絡 -->
+  <section>
+    <div class="section-head">
+      <div class="section-num-big">06</div>
+      <div>
+        <div class="section-tag">緊急聯絡</div>
+        <div class="section-title">手機備忘錄存一份</div>
+        <div class="section-en">EMERGENCY CONTACT</div>
+      </div>
+    </div>
+
+    <div class="items">
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">駐韓國台北代表部</div>
+          <div class="item-note"><span class="hash">#</span>+82-2-6329-6000（一般）／ +82-10-9080-2761（24h 緊急）。地址：首爾鐘路區世宗大路 149 樓 6 樓。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">韓國緊急電話</div>
+          <div class="item-note"><span class="hash">#</span>警察 112 / 救護 119 / 觀光警察 1330（中文 24h，免費）。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">信用卡海外掛失電話</div>
+          <div class="item-note"><span class="hash">#</span>把帶去的每張卡的海外掛失電話查好存起來。</div>
+        </div>
+        <div class="priority must">必做</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">航空公司 LJ 真航空</div>
+          <div class="item-note"><span class="hash">#</span>+82-1600-0606。延誤、行李遺失打這支。</div>
+        </div>
+        <div class="priority high">重要</div>
+      </div>
+
+      <div class="item" onclick="this.classList.toggle('done')">
+        <div class="checkbox"></div>
+        <div class="item-body">
+          <div class="item-name">住宿房東 / Airbnb</div>
+          <div class="item-note"><span class="hash">#</span>從 App 把對話複製到 Notes 一份備份。</div>
+        </div>
+        <div class="priority high">重要</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="footer">
+  <div class="footer-mark">서울</div>
+  <div class="footer-text">SEE YOU IN SEOUL · 5.09 → 5.16</div>
+</div>
+
+<div style="position:sticky;bottom:0;left:0;right:0;padding:10px 14px;background:rgba(255,255,255,0.96);backdrop-filter:blur(12px);border-top:1px solid var(--line);display:flex;gap:8px;align-items:center;z-index:10;font-size:11px;font-family:ui-monospace,monospace;">
+  <span style="color:var(--ink-2);letter-spacing:0.1em;">PROGRESS</span>
+  <span id="progress" style="color:var(--red);font-family:'Times New Roman',serif;font-size:18px;font-weight:bold;">0%</span>
+  <div style="flex:1;height:3px;background:var(--bg-3);overflow:hidden;border-radius:2px;">
+    <div id="progressFill" style="height:100%;background:var(--red);width:0%;transition:width 0.3s;"></div>
+  </div>
+  <button onclick="resetAll()" style="padding:6px 12px;font-family:ui-monospace,monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;background:transparent;border:1px solid var(--red);color:var(--red);cursor:pointer;border-radius:2px;">重設</button>
+</div>
+
+<script>
+const KEY = "seoul_checklist_v5_2026";
+
+const allItems = document.querySelectorAll('.item');
+allItems.forEach((item, idx) => {
+  item.dataset.itemId = 'item_' + idx;
+});
+
+function loadState() {
+  try {
+    const saved = localStorage.getItem(KEY);
+    if (saved) {
+      const state = JSON.parse(saved);
+      allItems.forEach(item => {
+        if (state[item.dataset.itemId]) item.classList.add('done');
+      });
+    }
+  } catch(e) {}
+  updateProgress();
+}
+
+function saveState() {
+  try {
+    const state = {};
+    allItems.forEach(item => {
+      if (item.classList.contains('done')) state[item.dataset.itemId] = true;
+    });
+    localStorage.setItem(KEY, JSON.stringify(state));
+  } catch(e) {}
+}
+
+function updateProgress() {
+  const total = allItems.length;
+  const done = document.querySelectorAll('.item.done').length;
+  const pct = total ? Math.round((done / total) * 100) : 0;
+  document.getElementById('progress').textContent = pct + '%';
+  document.getElementById('progressFill').style.width = pct + '%';
+}
+
+allItems.forEach(item => {
+  item.addEventListener('click', () => {
+    setTimeout(() => { saveState(); updateProgress(); }, 10);
+  });
+});
+
+function resetAll() {
+  if (confirm('確定要重設所有勾選嗎？')) {
+    try { localStorage.removeItem(KEY); } catch(e) {}
+    allItems.forEach(item => item.classList.remove('done'));
+    updateProgress();
+  }
+}
+
+loadState();
+</script>
+
+</body>
+</html>
